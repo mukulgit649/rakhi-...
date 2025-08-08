@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Raksha Bandhan 💖</title>
+<style>
+    body {
+        margin: 0;
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(to bottom right, #ffe5ec, #ffeef8);
+        overflow-x: hidden;
+    }
+    .container {
+        max-width: 800px;
+        margin: 50px auto;
+        background: white;
+        padding: 30px;
+        border-radius: 20px;
+        box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        position: relative;
+        z-index: 10;
+        animation: fadeIn 1.5s ease-in-out;
+    }
+    @keyframes fadeIn {
+        from {opacity: 0; transform: translateY(20px);}
+        to {opacity: 1; transform: translateY(0);}
+    }
+    h1 {
+        font-family: 'Great Vibes', cursive;
+        color: #ff4f81;
+        text-align: center;
+        font-size: 3rem;
+        margin-bottom: 10px;
+    }
+    p {
+        font-size: 1.2rem;
+        text-align: center;
+        line-height: 1.8;
+        color: #333;
+        white-space: pre-line;
+    }
+    .signature {
+        text-align: center;
+        margin-top: 20px;
+        font-weight: bold;
+        color: #ff4f81;
+    }
+    .rakhi-animation {
+        width: 100px;
+        animation: spin 6s linear infinite;
+        display: block;
+        margin: 0 auto 20px;
+    }
+    @keyframes spin {
+        from {transform: rotate(0deg);}
+        to {transform: rotate(360deg);}
+    }
+    /* Floating hearts */
+    .heart {
+        position: absolute;
+        animation: floatUp 8s infinite ease-in;
+        color: #ff4f81;
+        font-size: 24px;
+        opacity: 0.8;
+    }
+    @keyframes floatUp {
+        0% {transform: translateY(100vh) scale(0.5); opacity: 1;}
+        100% {transform: translateY(-10vh) scale(1.5); opacity: 0;}
+    }
+</style>
+</head>
+<body>
+
+<!-- Floating Hearts -->
+<script>
+for(let i=0; i<20; i++){
+    let heart = document.createElement('div');
+    heart.className = 'heart';
+    heart.style.left = Math.random()*100 + 'vw';
+    heart.style.animationDuration = (5 + Math.random()*5) + 's';
+    heart.innerHTML = '💖';
+    document.body.appendChild(heart);
+}
+</script>
+
+<div class="container">
+    <img class="rakhi-animation" src="https://upload.wikimedia.org/wikipedia/commons/0/0f/Rakhi_design.svg" alt="Rakhi">
+    <h1>Happy Raksha Bandhan, Didi 💝</h1>
+    <p>
+From the days of crayons and scraped knees,
+to the dreams we whisper under the stars —
+you’ve been my anchor in every storm,
+my laughter in every tear.
+
+Your rakhi is more than a thread,
+it’s the promise of a bond that no time can break.
+It carries your care, your prayers,
+and the unspoken love that wraps around my heart.
+
+You taught me courage without lectures,
+kindness without rules,
+and love without conditions.
+Every festival, every fight, every shared smile —
+they’re stitched into the fabric of who I am.
+
+Today, I tie my gratitude to you,
+invisible yet eternal.
+No matter the miles, no matter the years,
+I will always be your little brother —
+the one you protected,
+the one who will always protect you back.
+    </p>
+    <div class="signature">— Your Brother, Mukul Thakur 💜</div>
+</div>
+
+</body>
+</html>
+
+
